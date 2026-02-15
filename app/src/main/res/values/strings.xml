@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">PassGuard – Offline Password Risk Analyzer</string>
+
+    <!-- Hero -->
+    <string name="hero_title">PassGuard</string>
+    <string name="hero_subtitle">Passwords never leave your device.\n100% offline analysis. No network transmission.</string>
+
+    <!-- Input -->
+    <string name="input_label">Enter password to analyze</string>
+    <string name="input_placeholder">Type or paste a password…</string>
+    <string name="toggle_visibility">Toggle password visibility</string>
+
+    <!-- Buttons -->
+    <string name="btn_analyze">Analyze Password</string>
+    <string name="btn_generate">Generate</string>
+    <string name="btn_passphrase">Passphrase</string>
+
+    <!-- Clipboard -->
+    <string name="clipboard_title">Auto-clear clipboard</string>
+    <string name="clipboard_subtitle">Clears after 30 seconds</string>
+
+    <!-- Strength -->
+    <string name="section_strength">Password Strength</string>
+    <string name="entropy_bits">%1$.1f bits of entropy</string>
+    <string name="entropy_scale_min">0</string>
+    <string name="entropy_scale_max">128+ bits</string>
+    <string name="strength_very_weak">VERY WEAK</string>
+    <string name="strength_weak">WEAK</string>
+    <string name="strength_moderate">MODERATE</string>
+    <string name="strength_strong">STRONG</string>
+    <string name="strength_very_strong">VERY STRONG</string>
+
+    <!-- Crack Time -->
+    <string name="section_crack_time">Crack Time Estimates</string>
+    <string name="guess_rate_trillion">%1$.0fT guesses/sec</string>
+    <string name="guess_rate_billion">%1$.0fB guesses/sec</string>
+    <string name="guess_rate_million">%1$.0fM guesses/sec</string>
+    <string name="guess_rate_raw">%1$.0f guesses/sec</string>
+
+    <!-- Risk -->
+    <string name="section_risk">Risk Analysis</string>
+    <string name="risk_none">No obvious risky patterns detected.</string>
+
+    <!-- Generated -->
+    <string name="section_generated">Generated Output</string>
+    <string name="generated_entropy">Entropy: %1$.1f bits</string>
+    <string name="generated_passphrase">Passphrase: %1$s</string>
+
+    <!-- OWASP -->
+    <string name="owasp_title">OWASP Reference</string>
+    <string name="owasp_body">Weak credentials are a major factor in credential stuffing attacks. See OWASP Top 10: Identification and Authentication Failures.</string>
+
+    <!-- Pattern messages -->
+    <string name="pattern_only_numbers">Only numbers used</string>
+    <string name="pattern_only_lowercase">Only lowercase letters</string>
+    <string name="pattern_repeated">Repeated characters detected</string>
+    <string name="pattern_sequence">Common sequence pattern detected</string>
+    <string name="pattern_name_number">Name123 pattern detected</string>
+    <string name="pattern_common">Common password detected</string>
+</resources>

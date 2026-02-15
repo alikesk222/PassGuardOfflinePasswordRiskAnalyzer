@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">PassGuard – Çevrimdışı Şifre Risk Analizörü</string>
+
+    <!-- Hero -->
+    <string name="hero_title">PassGuard</string>
+    <string name="hero_subtitle">Şifreleriniz cihazınızdan asla çıkmaz.\n%100 çevrimdışı analiz. Ağ iletimi yok.</string>
+
+    <!-- Input -->
+    <string name="input_label">Analiz edilecek şifreyi girin</string>
+    <string name="input_placeholder">Bir şifre yazın veya yapıştırın…</string>
+    <string name="toggle_visibility">Şifre görünürlüğünü değiştir</string>
+
+    <!-- Buttons -->
+    <string name="btn_analyze">Şifreyi Analiz Et</string>
+    <string name="btn_generate">Oluştur</string>
+    <string name="btn_passphrase">Parola Cümlesi</string>
+
+    <!-- Clipboard -->
+    <string name="clipboard_title">Panoyu otomatik temizle</string>
+    <string name="clipboard_subtitle">30 saniye sonra temizlenir</string>
+
+    <!-- Strength -->
+    <string name="section_strength">Şifre Gücü</string>
+    <string name="entropy_bits">%1$.1f bit entropi</string>
+    <string name="entropy_scale_min">0</string>
+    <string name="entropy_scale_max">128+ bit</string>
+    <string name="strength_very_weak">ÇOK ZAYIF</string>
+    <string name="strength_weak">ZAYIF</string>
+    <string name="strength_moderate">ORTA</string>
+    <string name="strength_strong">GÜÇLÜ</string>
+    <string name="strength_very_strong">ÇOK GÜÇLÜ</string>
+
+    <!-- Crack Time -->
+    <string name="section_crack_time">Kırılma Süresi Tahminleri</string>
+    <string name="guess_rate_trillion">%1$.0fT deneme/sn</string>
+    <string name="guess_rate_billion">%1$.0fB deneme/sn</string>
+    <string name="guess_rate_million">%1$.0fM deneme/sn</string>
+    <string name="guess_rate_raw">%1$.0f deneme/sn</string>
+
+    <!-- Risk -->
+    <string name="section_risk">Risk Analizi</string>
+    <string name="risk_none">Belirgin bir riskli kalıp tespit edilmedi.</string>
+
+    <!-- Generated -->
+    <string name="section_generated">Oluşturulan Çıktı</string>
+    <string name="generated_entropy">Entropi: %1$.1f bit</string>
+    <string name="generated_passphrase">Parola cümlesi: %1$s</string>
+
+    <!-- OWASP -->
+    <string name="owasp_title">OWASP Referansı</string>
+    <string name="owasp_body">Zayıf kimlik bilgileri, kimlik bilgisi doldurma saldırılarında önemli bir faktördür. Bkz. OWASP Top 10: Kimlik Doğrulama Hataları.</string>
+
+    <!-- Pattern messages -->
+    <string name="pattern_only_numbers">Sadece rakam kullanılmış</string>
+    <string name="pattern_only_lowercase">Sadece küçük harf kullanılmış</string>
+    <string name="pattern_repeated">Tekrarlanan karakterler tespit edildi</string>
+    <string name="pattern_sequence">Yaygın sıralı kalıp tespit edildi</string>
+    <string name="pattern_name_number">İsim123 kalıbı tespit edildi</string>
+    <string name="pattern_common">Yaygın şifre tespit edildi</string>
+</resources>
